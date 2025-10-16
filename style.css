@@ -1,0 +1,4 @@
+/* Additional overrides if needed */
+.hero { text-align: center; padding: 40px 0; }
+.hero h1 { margin-bottom: 8px; }
+.actions { display: inline-flex; gap: 10px; margin-top: 12px; }

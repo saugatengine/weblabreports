@@ -1,0 +1,44 @@
+/* Base styles */
+:root {
+  --primary: #2c3e50;
+  --accent: #18bc9c;
+  --bg: #f6f8fa;
+  --text: #333;
+  --danger: #e74c3c;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; color: var(--text); background: var(--bg); }
+.container { max-width: 1100px; margin: 24px auto; padding: 0 16px; }
+
+.navbar { display: flex; align-items: center; justify-content: space-between; padding: 12px 16px; background: var(--primary); color: #fff; }
+.navbar a { color: #fff; text-decoration: none; margin: 0 8px; }
+.navbar .logo { height: 28px; vertical-align: middle; margin-right: 8px; }
+.nav-brand a { display: inline-flex; align-items: center; font-weight: 700; letter-spacing: 0.5px; }
+
+.card { background: #fff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+
+h1, h2, h3 { color: var(--primary); }
+button, .btn { background: var(--accent); color: #fff; border: none; padding: 10px 14px; border-radius: 8px; cursor: pointer; }
+.btn.secondary { background: #6c757d; }
+.btn.danger { background: var(--danger); }
+.btn.link { background: transparent; color: var(--primary); padding: 0; }
+
+input, select, textarea { width: 100%; padding: 10px; border: 1px solid #d1d5db; border-radius: 8px; outline: none; }
+label { display: block; margin: 8px 0 6px; font-weight: 600; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.table { width: 100%; border-collapse: collapse; }
+.table th, .table td { border: 1px solid #e5e7eb; padding: 8px 10px; text-align: left; }
+.table th { background: #f3f4f6; }
+
+.footer { text-align: center; padding: 24px; color: #6b7280; }
+.alert { padding: 10px 12px; border-radius: 8px; margin-bottom: 12px; }
+.alert.error { background: #fdecea; color: #b00020; }
+.alert.success { background: #e6ffed; color: #046307; }
+.badge { display: inline-block; padding: 2px 8px; background: #e5e7eb; border-radius: 999px; font-size: 12px; }
+.status-pending { background: #fff7ed; color: #b45309; }
+.status-in_kitchen { background: #eff6ff; color: #1d4ed8; }
+.status-ready { background: #ecfeff; color: #0e7490; }
+.status-served { background: #ecfdf5; color: #047857; }
+.status-cancelled { background: #fef2f2; color: #b91c1c; }
+.status-paid { background: #eef2ff; color: #4f46e5; }
